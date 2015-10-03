@@ -1,4 +1,4 @@
-Welcome to the WRF-Setup-Script wiki!  This page contains a basic overview of the project (straight out of the Readme).  See the pages in the sidebar for more information.
+Welcome to the WRF-Setup-Script wiki!  This page contains a basic overview of the project.  See the pages in the sidebar for more information.
 
 #What do these scripts do?
 
