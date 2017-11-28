@@ -1,10 +1,10 @@
-#A Few Quick Notes
+# A Few Quick Notes
 
 1. This script must be run in the same directory as the downloaded WRF, WPS, WRF-Chem, and GEOGRID tarballs.
 2. The path to the downloaded files *cannot* contain *any* spaces - WRF will not compile if the path has spaces.
 3. This script uses [Homebrew](http://brew.sh) on Macs and either Apt or [Linuxbrew](https://github.com/Homebrew/linuxbrew) on Linux.
 
-#Preparation
+# Preparation
 
 1. On Mac, install [Homebrew](http://brew.sh).
 2. If your system does not have Git (run `which git` in Terminal, if a path shows up, your system has Git), run:
@@ -23,7 +23,7 @@
 6. Move the downloaded tar files into the directory containing the scripts.
 7. As of this writing, WRF Version 3.7.1 is the latest stable release.  You may need to change the version numbers in the variables file to match the version that you downloaded.
 
-#Running the Script
+# Running the Script
 
 1. In terminal, cd into the directory into which you downloaded the script and tarballs.
 2. Run `sudo ./WRFSetup.sh` if you have sudo privileges and are not certain that all of the required support software and libraries have been installed and you are not using [Homebrew](http://brew.sh).
