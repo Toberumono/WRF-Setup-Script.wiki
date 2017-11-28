@@ -1,4 +1,4 @@
-#Mac OSX
+# Mac OSX
 
 + `WRFSetup.sh`
   - This script will require sudo privileges to set up [Caskroom](https://github.com/caskroom).
@@ -6,7 +6,7 @@
 + `WRFClean.sh`
   - This script only interacts with WRF and WPS, and does not, therefore, require sudo.
 
-#Linux
+# Linux
 
 + `WRFSetup.sh`
   - This script will require sudo privileges when it is first run because it uses apt.
